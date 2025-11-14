@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habitaciones - HOSTAL SAUNA OASIS</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles/bootstrap.min.css"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 25px;
+      right: 25px;
+      background-color: #25d366;
+      color: white;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 35px;
+      box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+      z-index: 1000;
+      animation: pulse 2s infinite;
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .whatsapp-float i {
+      margin-top: 10px;
+    }
+
+    .whatsapp-float:hover {
+      background-color: #1ebe5d;
+      transform: scale(1.1);
+      box-shadow: 0 0 20px #25d366;
+      text-decoration: none;
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6);
+      }
+      70% {
+        transform: scale(1.05);
+        box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+      }
+      100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+      }
+    }
+</style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-light position-fixed top-0 start-0 w-100 shadow-sm" id="navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center fw-bold text-dark" href="index.html">
+      <img src="LOGO CELESTE.png" alt="Logo" width="40" height="40" class="me-2">
+      HOSTAL SAUNA OASIS
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav gap-2 align-items-lg-center">
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="index.html">INICIO</a>
+        </li>
+        <li class="nav-item dropdown d-flex align-items-center">
+          <a class="nav-link text-dark fw-semibold" href="Habitaciones.html">
+            HABITACIONES
+          </a>
+          <a class="nav-link dropdown-toggle dropdown-toggle-split text-dark fw-semibold px-1" 
+              href="#" 
+              id="habitacionesDropdown" 
+              role="button" 
+              data-bs-toggle="dropdown" 
+              aria-expanded="false">
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="Matrimonial.html">Matrimonial</a></li>
+            <li><a class="dropdown-item" href="H.M con Mueble téntrico.html">Matrimonial(con mueble téntrico)</a></li>
+            <li><a class="dropdown-item" href="Familiar.html">Doble/Familiar/Triple</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown d-flex align-items-center">
+          <a class="nav-link text-dark fw-semibold" href="Sauna.html">
+            SAUNAS
+          </a>
+          <a class="nav-link dropdown-toggle dropdown-toggle-split text-dark fw-semibold px-1" 
+              href="#" 
+              id="habitacionesDropdown" 
+              role="button" 
+              data-bs-toggle="dropdown" 
+              aria-expanded="false">
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="Sauna Privado.html">Sauna Privado</a></li>
+            <li><a class="dropdown-item" href="Sauna Familiar.html">Sauna Familiar</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="https://wa.me/51941149156?text=Hola,%20quisiera%20más%20información porfavor">RESERVA</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="Ubicación.html">UBICACIÓN</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<br>
+<br>
+<br>
+<br>
+<section>
+    <h1 class="display-5 fw-bold text-black text-center">NUESTRAS HABITACIONES</h1>
+    <div class="container p-4 rounded" style="background-color: rgba(197, 177, 112, 1); max-width: 800px;">
+      <p class="lead mt-3 text-dark" style="text-align: justify;">
+      Venga y relájese en una de nuestras habitaciones matrimoniales y familiares,
+      con limpieza diaria y ambiente acogedor perfectamente equipadas 
+      a su disposición para que disfrute de un momento cómodo.
+      Disfruta de nuestras habitaciones con WiFi gratuito y servicios de streaming como HBO y Netflix.
+      </p>
+    </div>
+    <br>
+    <h4 class="display-6 fw-bold text-black text-center">
+        "Un lugar para sentirse relajado y escaparse de la rutina"
+    </h4>
+    <div class="d-flex justify-content-center my-4">
+      <video width="388" height="690" controls preload="auto">
+      <source src="Video Oasis.mp4" type="video/mp4">
+      Tu navegador no soporta el elemento de video.
+      </video>
+    </div>
+    <br>
+    <p class="display-6 fw-bold text-black text-center">TIPOS DE HABITACIONES</p>
+<div class="card mb-3 mx-auto" style="max-width: 1093px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <a href="Matrimonial.html">
+      <img src="Cama Matrimonial.jpeg" class="img-fluid rounded-start w-100" style="height: 539px; object-fit: cover;">
+      </a>
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title">
+          <a href="Matrimonial.html" class="text-decoration-none fw-bold text-dark">
+          HABITACIÓN MATRIMONIAL
+          </a>
+        </h5>
+        <p class="d-flex align-items-center mb-2">
+          <i class="fa-solid fa-bed"></i>
+          <small class="text-body-secondary">1 cama de 2 plazas</small>
+        </p>
+        <p class="card-text">La habitación Matrimonial es un remanso de tranquilidad donde podrás descansar plácidamente después de un día lleno.<br>
+          Dispone de:<br>
+          -Una cama de dos plazas<br>
+          -Velador<br> 
+          -Ropero<br>
+          -TV con cable de 32 pulgadas<br>
+          -Mesa y sillas<br>
+          -Internet gratis<br>
+          -2 plataformas de streaming gratis y son: Netflix y HBO Max<br>
+          -Toalla<br>
+          -Papel higiénico<br>
+          -Jabón<br>
+          -Baño privado<br>
+          -Agua caliente<br>
+          -Cochera Privada</p>
+          <a href="Matrimonial.html" class="btn" style="background-color: rgb(206, 156, 19); color: white;">Ver más</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card mb-3 mx-auto" style="max-width: 1093px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <a href="H.M con Mueble téntrico.html">
+      <img src="H.M con mueble.jpeg" class="img-fluid rounded-start w-100" style="height: 539px; object-fit: cover;">
+      </a>
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title">
+          <a href="H.M con Mueble téntrico.html" class="text-decoration-none fw-bold text-dark">
+          HABITACIÓN MATRIMONIAL (con mueble téntrico)
+          </a>
+        </h5>
+        <p class="d-flex align-items-center mb-2">
+          <i class="fa-solid fa-bed"></i>
+          <small class="text-body-secondary">1 cama de 2 plazas</small>
+        </p>
+        <p class="card-text">La habitación Matrimonial está diseñada para ofrecer una experiencia de confort y privacidad.<br>
+          Cuenta con:<br>
+          -Una cama de dos plazas<br>
+          -Velador<br>
+          -Ropero<br>
+          -TV con cable de 32 pulgadas<br>
+          -Mesa y sillas<br>
+          -Internet gratis<br>
+          -2 plataformas de streaming gratis y son: Netflix y HBO Max<br>
+          -Toalla<br>
+          -Papel higiénico<br>
+          -Jabón<br>
+          -1 mueble téntrico<br>
+          -Cochera Privada<br>
+          -Agua caliente<br>
+          -Baño privado</p>
+          <a href="H.M con Mueble téntrico.html" class="btn" style="background-color: rgb(206, 156, 19); color: white;">Ver más</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card mb-3 mx-auto" style="max-width: 1093px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <a href="Familiar.html">
+      <img src="Cama Familiar.jpeg" class="img-fluid rounded-start w-100" style="height: 539px; object-fit: cover;">
+      </a>
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title">
+          <a href="Familiar.html" class="text-decoration-none fw-bold text-dark">
+          HABITACIÓN FAMILIAR
+          </a>
+        </h5>
+        <p class="d-flex align-items-center mb-2">
+          <i class="fa-solid fa-bed"></i>
+          <small class="text-body-secondary">1 cama de 2 plazas - 1 cama de 1.5 plaza</small>
+        </p>
+        <p class="card-text">La habitación Familiar es perfecta para familias o grupos de amigos.<br> 
+          Cuenta con:<br>
+          -Una cama de dos plazas<br>
+          -Una cama de 1.5 plazas<br>
+          -Velador<br>
+          -Ropero<br>
+          -TV con cable de 32 pulgadas<br>
+          -Mesa y sillas<br>
+          -Internet gratis<br>
+          -2 plataformas de streaming gratis y son: Netflix y HBO Max<br>
+          -2 Toallas<br>
+          -Papel higiénico<br>
+          -Agua caliente<br>
+          -Jabón<br>
+          -Baño Privado<br>
+          -Cochera Privada</p>
+          <a href="Familiar.html" class="btn btn-btn" style="background-color: rgb(206, 156, 19); color: white;">Ver más</a>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+<br>
+<div class="container my-5">
+  <div class="bg-white border rounded-4 shadow p-5 text-center">
+    <h3 class="mb-4">Horarios de Ingreso y Salida</h3>
+    <div class="row justify-content-center">
+      <div class="col-md-4 d-flex align-items-center justify-content-center mb-3">
+        <i class="bi bi-door-open display-4 me-3 text-success"></i>
+        <div>
+          <h5 class="mb-1">Check In</h5>
+          <p class="mb-0">Desde las 6:00 AM</p>
+        </div>
+      </div>
+      <div class="col-md-4 d-flex align-items-center justify-content-center mb-3">
+        <i class="bi bi-box-arrow-left display-4 me-3 text-danger"></i>
+        <div>
+          <h5 class="mb-1">Check Out</h5>
+          <p class="mb-0">Hasta las 12:00 PM</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<footer class="text-white text-center py-4">
+  <div class="container">
+    <p class="mb-2">&copy; 2025 Hostal SAUNA OASIS | Todos los derechos reservados</p>
+    <div class="d-flex flex-column flex-md-row justify-content-center align-items-center gap-3">
+      <a href="https://www.facebook.com/saunahostaloasisilo/" class="text-white text-decoration-none">
+        <i class="bi bi-facebook"></i> Facebook
+      </a>
+      <span><i class="bi bi-telephone"></i> 053-634025</span>
+      <span><i class="bi bi-telephone-fill"></i> 941 149 156</span>
+      <a href="mailto:oasis.sauna.ilo@gmail.com" class="text-white text-decoration-none">
+        <i class="bi bi-envelope"></i> oasis.sauna.ilo@gmail.com
+      </a>
+    </div>
+  </div>
+  <script>
+    let prevScrollpos = window.pageYOffset;
+    const navbar = document.getElementById("navbar");
+
+    window.onscroll = function () {
+      let currentScrollPos = window.pageYOffset;
+      if (prevScrollpos > currentScrollPos) {
+        navbar.style.top = "0";
+      } else {
+        navbar.style.top = "-80px";
+      }
+      prevScrollpos = currentScrollPos;
+    };
+  </script>
+</footer>
+<a href="https://wa.me/51941149156?text=Hola,%20quisiera%20más%20información%20por%20favor"
+     class="whatsapp-float"
+     target="_blank"
+     title="Reservar por WhatsApp">
+     <i class="bi bi-whatsapp"></i>
+  </a>
+</body>
+</html>

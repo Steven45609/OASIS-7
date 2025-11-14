@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HOSTAL SAUNA OASIS</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles/bootstrap.min.css"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="styles_2.css"/>
+  <link rel="stylesheet" href="https://img.icons8.com/officel/80/netflix.png" rel="stylesheet">
+  <link rel="stylesheet" href="https://img.icons8.com/ios-filled/50/hbo.png" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 25px;
+      right: 25px;
+      background-color: #25d366;
+      color: white;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 35px;
+      box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+      z-index: 1000;
+      animation: pulse 2s infinite;
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .whatsapp-float i {
+      margin-top: 10px;
+    }
+
+    .whatsapp-float:hover {
+      background-color: #1ebe5d;
+      transform: scale(1.1);
+      box-shadow: 0 0 20px #25d366;
+      text-decoration: none;
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6);
+      }
+      70% {
+        transform: scale(1.05);
+        box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+      }
+      100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+      }
+    }
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-light position-fixed top-0 start-0 w-100 shadow-sm" id="navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center fw-bold text-dark" href="index.html">
+      <img src="LOGO CELESTE.png" alt="Logo" width="40" height="40" class="me-2">
+      HOSTAL SAUNA OASIS 
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav gap-2 align-items-lg-center">
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="index.html">INICIO</a>
+        </li>
+        <li class="nav-item dropdown d-flex align-items-center">
+          <a class="nav-link text-dark fw-semibold" href="Habitaciones.html">
+            HABITACIONES
+          </a>
+          <a class="nav-link dropdown-toggle dropdown-toggle-split text-dark fw-semibold px-1" 
+              href="#" 
+              id="habitacionesDropdown" 
+              role="button" 
+              data-bs-toggle="dropdown" 
+              aria-expanded="false">
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="Matrimonial.html">Matrimonial</a></li>
+            <li><a class="dropdown-item" href="H.M con Mueble téntrico.html">Matrimonial(con mueble téntrico)</a></li>
+            <li><a class="dropdown-item" href="Familiar.html">Familiar</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown d-flex align-items-center">
+          <a class="nav-link text-dark fw-semibold" href="Sauna.html">
+            SAUNAS
+          </a>
+          <a class="nav-link dropdown-toggle dropdown-toggle-split text-dark fw-semibold px-1" 
+              href="#" 
+              id="habitacionesDropdown" 
+              role="button" 
+              data-bs-toggle="dropdown" 
+              aria-expanded="false">
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="Sauna Privado.html">Sauna Privado</a></li>
+            <li><a class="dropdown-item" href="Sauna Familiar.html">Sauna Familiar</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="https://wa.me/51941149156?text=Hola,%20quisiera%20más%20información porfavor">RESERVA</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="Ubicación.html">UBICACIÓN</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<section class="py-5">
+  <div id="background-carousel" class="position-absolute top-0 start-0 w-100 z-n1">
+    <div class="carousel slide h-100" data-bs-ride="carousel" id="bgCarousel">
+      <div class="carousel-inner h-100">
+        <div class="carousel-item active">
+          <img src="Puerto de Ilo.jpg" class="d-block w-100 object-fit-cover" alt="Puerto">
+        </div>
+        <div class="carousel-item">
+          <img src="Ilo 2.jpg" class="d-block w-100 object-fit-cover" alt="Ilo">
+        </div>
+        <div class="carousel-item">
+          <img src="Ilo 3.jpg" class="d-block w-100 object-fit-cover" alt="Ilo 3">
+        </div>
+        <div class="carousel-item">
+          <img src="Ilo 4.jpg" class="d-block w-100 object-fit-cover" alt="Ilo 4">
+        </div>
+        <div class="carousel-item">
+          <img src="Malecon Costero.jpeg" class="d-block w-100 object-fit-cover" alt="Malecon">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<section class="my-5 py-5">
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+  <div class="container p-4 rounded" style="max-width: 800px;">
+    <h1 class="display-5 fw-bold text-black text-center">Bienvenidos al Hostal Sauna Oasis</h1>
+    <br>
+    <p class="lead mt-3 text-dark" style="text-align: justify;">
+      Este hostal está ubicado en la maravillosa y encantadora ciudad del puerto de Ilo, donde experimentará un alto nivel de comodidad, seguridad y servicio personalizado para que se
+      <br>
+      sienta como en casa y que solo encontrará en Oasis.
+      Ilo es una magnífica elección para los viajeros, ya que ofrece un ambiente cómodo,
+      además de numerosos servicios diseñados para mejorar tu estancia,
+      también es conocido por su gastronomía, cultura y sus lugares turísticos como nuestras playas, atardeceres, malecón, glorietas y demás lugares maravillosos por visitar.
+    </p>
+  </div>
+  <section class="py-5 bg-light" id="servicios">
+  <div class="container text-center">
+    <h1 class="fw-bold text-black mb-5">Nuestros Servicios</h1>
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+      <div class="col">
+        <div class="card-body-2 h-100 p-4">
+          <i class="bi bi-wifi" style="font-size: 50px; color: rgb(206, 156, 19);"></i>
+          <h5 class="card-title mt-3 fw-semibold">Conexión Wi-Fi Gratuita</h5>
+          <p class="text-muted">Mantente conectado en todo momento con nuestra red, disponible en todas las áreas del hotel.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card-body-2 h-100 p-4">
+          <img width="60" height="60" src="https://img.icons8.com/officel/80/netflix.png" alt="Netflix"/>
+          <h5 class="card-title mt-3 fw-semibold">Netflix Gratis</h5>
+          <p class="text-muted">Disfruta de tus series y películas favoritas en la comodidad de tu habitación.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card-body-2 h-100 p-4">
+          <img width="60" height="60" src="https://img.icons8.com/ios-filled/50/hbo.png" alt="HBO"/>
+          <h5 class="card-title mt-3 fw-semibold">HBO Max Gratis</h5>
+          <p class="text-muted">Relájate con una gran selección de contenido exclusivo disponible sin costo adicional.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card-body-2 h-100 p-4">
+          <i class="bi bi-car-front-fill" style="font-size: 50px; color: rgb(206, 156, 19);"></i>
+          <h5 class="card-title mt-3 fw-semibold">Cochera Privada</h5>
+          <p class="text-muted">Tu vehículo estará seguro en nuestras cocheras privadas, disponibles las 24 horas.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card-body-2 h-100 p-4">
+          <i class="bi bi-shield-lock-fill" style="font-size: 50px; color: rgb(206, 156, 19);"></i>
+          <h5 class="card-title mt-3 fw-semibold">Seguridad 24/7</h5>
+          <p class="text-muted">Contamos con cámaras de seguridad y personal disponible todo el día para tu tranquilidad.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card-body-2 h-100 p-4">
+          <i class="bi bi-person-check-fill" style="font-size: 50px; color: rgb(206, 156, 19);"></i>
+          <h5 class="card-title mt-3 fw-semibold">Atención Personalizada</h5>
+          <p class="text-muted">Nuestro equipo está siempre dispuesto a ayudarte para que disfrutes de una estadía inolvidable.</p>
+        </div>
+      </div>
+      <div class="col mx-auto">
+        <div class="card-body-2 h-100 p-4">
+          <i class="bi bi-gift-fill" style="font-size: 50px; color: rgb(206, 156, 19);"></i>
+          <h5 class="card-title mt-3 fw-semibold">Cortesías Especiales</h5>
+          <p class="text-muted">Recibe detalles especiales y beneficios exclusivos al hospedarte con nosotros.</p>
+        </div>
+      </div>
+    </div>
+    <p class="fs-5 mt-5 fw-semibold text-secondary">
+      ¡Disfruta de todos estos servicios durante tu estadía con nosotros!
+    </p>
+  </div>
+</section>
+  <div class="container my-5">
+    <div class="bg-white border rounded-4 shadow p-5 text-center">
+      <h3 class="mb-4">Horarios de Ingreso y Salida</h3>
+      <div class="row justify-content-center">
+        <div class="col-md-4 d-flex align-items-center justify-content-center mb-3">
+          <i class="bi bi-door-open display-4 me-3 text-success"></i>
+          <div>
+            <h5 class="mb-1">Check In</h5>
+            <p class="mb-0">Desde las 6:00 AM</p>
+          </div>
+        </div>
+        <div class="col-md-4 d-flex align-items-center justify-content-center mb-3">
+          <i class="bi bi-box-arrow-left display-4 me-3 text-danger"></i>
+          <div>
+            <h5 class="mb-1">Check Out</h5>
+            <p class="mb-0">Hasta las 12:00 PM</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="text-white text-center py-4">
+  <div class="container">
+    <p class="mb-2">&copy; 2025 Hostal SAUNA OASIS | Todos los derechos reservados</p>
+    <div class="d-flex flex-column flex-md-row justify-content-center align-items-center gap-3">
+      <a href="https://www.facebook.com/saunahostaloasisilo/" class="text-white text-decoration-none">
+        <i class="bi bi-facebook"></i> Facebook
+      </a>
+      <span><i class="bi bi-telephone"></i> 053-634025</span>
+      <span><i class="bi bi-telephone-fill"></i> 941 149 156</span>
+      <a href="mailto:oasis.sauna.ilo@gmail.com" class="text-white text-decoration-none">
+        <i class="bi bi-envelope"></i> oasis.sauna.ilo@gmail.com
+      </a>
+    </div>
+  </div>
+  <script>
+    let prevScrollpos = window.pageYOffset;
+    const navbar = document.getElementById("navbar");
+    window.onscroll = function () {
+      let currentScrollPos = window.pageYOffset;
+      if (prevScrollpos > currentScrollPos) {
+        navbar.style.top = "0";
+      } else {
+        navbar.style.top = "-80px";
+      }
+      prevScrollpos = currentScrollPos;
+    };
+  </script>
+</footer>
+<a href="https://wa.me/51941149156?text=Hola,%20quisiera%20más%20información%20por%20favor"
+     class="whatsapp-float"
+     target="_blank"
+     title="Reservar por WhatsApp">
+     <i class="bi bi-whatsapp"></i>
+  </a>
+  </script>
+</body>
+</html>

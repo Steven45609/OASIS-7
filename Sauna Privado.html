@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sauna - Privado</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles/bootstrap.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 25px;
+      right: 25px;
+      background-color: #25d366;
+      color: white;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 35px;
+      box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+      z-index: 1000;
+      animation: pulse 2s infinite;
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .whatsapp-float i {
+      margin-top: 10px;
+    }
+
+    .whatsapp-float:hover {
+      background-color: #1ebe5d;
+      transform: scale(1.1);
+      box-shadow: 0 0 20px #25d366;
+      text-decoration: none;
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6);
+      }
+      70% {
+        transform: scale(1.05);
+        box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+      }
+      100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+      }
+    }
+
+    body {
+      font-family: 'Bell MT', 'Playfair Display', Georgia, serif;
+    }
+
+    #navbar {
+      transition: top 0.3s;
+    }
+
+    #zoomContainer {
+      position: fixed;
+      inset: 0;
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 2000;
+    }
+
+    #zoomContainer.show {
+      display: flex;
+      animation: fadeIn 0.3s ease;
+    }
+
+    #zoomBackground {
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.8);
+      z-index: 1999;
+      cursor: zoom-out;
+    }
+
+    #zoomedImg {
+      position: relative;
+      max-width: 90%;
+      max-height: 90%;
+      border-radius: 12px;
+      transition: transform 0.3s ease;
+      cursor: zoom-out;
+      z-index: 2001;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    #mainImage {
+      cursor: zoom-in;
+      transition: transform 0.3s ease;
+    }
+
+    #mainImage:hover {
+      transform: scale(1.03);
+    }
+
+    #zoomControls {
+      position: absolute;
+      bottom: 30px;
+      right: 30px;
+      display: flex;
+      gap: 10px;
+      z-index: 2002;
+    }
+
+    #zoomControls button {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+      transition: transform 0.2s;
+    }
+
+    #zoomControls button:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-light position-fixed top-0 start-0 w-100 shadow-sm" id="navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center fw-bold text-dark" href="index.html">
+      <img src="LOGO CELESTE.png" alt="Logo" width="40" height="40" class="me-2">
+      HOSTAL SAUNA OASIS
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav gap-2 align-items-lg-center">
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="index.html">INICIO</a>
+        </li>
+        <li class="nav-item dropdown d-flex align-items-center">
+          <a class="nav-link text-dark fw-semibold" href="Habitaciones.html">
+            HABITACIONES
+          </a>
+          <a class="nav-link dropdown-toggle dropdown-toggle-split text-dark fw-semibold px-1" 
+              href="#" 
+              id="habitacionesDropdown" 
+              role="button" 
+              data-bs-toggle="dropdown" 
+              aria-expanded="false">
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="Matrimonial.html">Matrimonial</a></li>
+            <li><a class="dropdown-item" href="H.M con Mueble téntrico.html">Matrimonial(con mueble téntrico)</a></li>
+            <li><a class="dropdown-item" href="Familiar.html">Familiar</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown d-flex align-items-center">
+          <a class="nav-link text-dark fw-semibold" href="Sauna.html">
+            SAUNAS
+          </a>
+          <a class="nav-link dropdown-toggle dropdown-toggle-split text-dark fw-semibold px-1" 
+              href="#" 
+              id="habitacionesDropdown" 
+              role="button" 
+              data-bs-toggle="dropdown" 
+              aria-expanded="false">
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="Sauna Privado.html">Sauna Privado</a></li>
+            <li><a class="dropdown-item" href="Sauna Familiar.html">Sauna Familiar</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="https://wa.me/51941149156?text=Hola,%20quisiera%20más%20información porfavor">RESERVA</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="Ubicación.html">UBICACIÓN</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<section class="my-5 py-5">
+  <div class="container-xl">
+    <div class="row g-4 align-items-start">
+      <div class="col-md-6">
+        <h1 class="display-5 fw-bold text-black">SAUNA PRIVADO</h1>
+        <p class="lead mb-4">Entra al sauna, relájate, respira profundo y deja que el calor haga su magia. Perfecto para cerrar el día con buen ánimo.</p>
+        <p class="lead mb-4">
+          Disfruta de una experiencia llena de confort en una acogedora sauna que cuenta con:
+        </p>
+        <ul class="list-unstyled">
+          <li><i class="bi bi-lamp me-2"></i> Vestuario</li>
+          <li><i class="fa-solid fa-shirt me-2"></i> Ropero</li>
+          <li><i class="fa-solid fa-toilet-portable me-2"></i> Estante</li>
+          <li><i class="fa-solid fa-temperature-high me-2"></i> Cámara de vapor</li>
+          <li><i class="fa-solid fa-shower me-2"></i> Ducha con Agua caliente / fría</li>
+          <li><i class="fa-solid fa-spa me-2"></i> Hierbas medicinales</li>
+          <li><i class="bi bi-bluetooth me-2"></i> Parlante con Bluetooth</li>
+          <li><i class="fa-solid fa-wifi me-2"></i> Internet gratuito</li>
+        </ul>
+      </div>
+      <div class="col-md-6">
+        <div class="row">
+          <div class="col-12 mb-3">
+            <img id="mainImage" src="Sauna P1.jpeg" class="img-fluid rounded shadow w-100" style="height: 400px; object-fit: cover;">
+          </div>
+          <div class="col-3">
+            <img src="Sauna P2.jpeg" class="img-thumbnail thumb" style="cursor:pointer; height:100px; object-fit:cover;">
+          </div>
+          <div class="col-3">
+            <img src="Sauna P2-2.jpeg" class="img-thumbnail thumb" style="cursor:pointer; height:100px; object-fit:cover;">
+          </div>
+          <div class="col-3">
+            <img src="Sauna P4.jpeg" class="img-thumbnail thumb" style="cursor:pointer; height:100px; object-fit:cover;">
+          </div>
+          <div class="col-3">
+            <img src="Sauna P.jpeg" class="img-thumbnail thumb" style="cursor:pointer; height:100px; object-fit:cover;">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="text-white text-center py-4">
+  <div class="container">
+    <p class="mb-2">&copy; 2025 Hostal SAUNA OASIS | Todos los derechos reservados</p>
+    <div class="d-flex flex-column flex-md-row justify-content-center align-items-center gap-3">
+      <a href="https://www.facebook.com/saunahostaloasisilo/" class="text-white text-decoration-none">
+        <i class="bi bi-facebook"></i> Facebook
+      </a>
+      <span><i class="bi bi-telephone"></i> 053-634025</span>
+      <span><i class="bi bi-telephone-fill"></i> 941 149 156</span>
+      <a href="mailto:oasis.sauna.ilo@gmail.com" class="text-white text-decoration-none">
+        <i class="bi bi-envelope"></i> oasis.sauna.ilo@gmail.com
+      </a>
+    </div>
+  </div>
+</footer>
+<script>
+    const thumbs = document.querySelectorAll(".thumb");
+    const mainImage = document.getElementById("mainImage");
+
+    thumbs.forEach(thumb => {
+      thumb.addEventListener("click", () => {
+        mainImage.src = thumb.src;
+      });
+    });
+
+    const zoomContainer = document.createElement("div");
+    zoomContainer.id = "zoomContainer";
+    zoomContainer.innerHTML = `
+      <div id="zoomBackground"></div>
+      <img id="zoomedImg" src="" alt="">
+      <div id="zoomControls">
+        <button id="zoomIn" class="btn btn-light btn-sm"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+        <button id="zoomOut" class="btn btn-light btn-sm"><i class="fa-solid fa-magnifying-glass-minus"></i></button>
+      </div>
+    `;
+    document.body.appendChild(zoomContainer);
+
+    const zoomedImg = document.getElementById("zoomedImg");
+    const zoomBackground = document.getElementById("zoomBackground");
+    const zoomInBtn = document.getElementById("zoomIn");
+    const zoomOutBtn = document.getElementById("zoomOut");
+
+    let zoomLevel = 1;
+    let isDragging = false;
+    let startX, startY, translateX = 0, translateY = 0;
+
+    mainImage.addEventListener("click", () => {
+      zoomedImg.src = mainImage.src;
+      zoomContainer.classList.add("show");
+      zoomLevel = 1;
+      translateX = 0;
+      translateY = 0;
+      zoomedImg.style.transform = "scale(1) translate(0px, 0px)";
+    });
+
+    function closeZoom() {
+      zoomContainer.classList.remove("show");
+      zoomLevel = 1;
+      translateX = 0;
+      translateY = 0;
+      zoomedImg.style.transform = "scale(1) translate(0px, 0px)";
+    }
+
+    zoomBackground.addEventListener("click", closeZoom);
+    zoomedImg.addEventListener("dblclick", closeZoom);
+
+    zoomInBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      zoomLevel += 0.2;
+      updateTransform();
+    });
+
+    zoomOutBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      zoomLevel = Math.max(1, zoomLevel - 0.2);
+      updateTransform();
+    });
+
+    zoomedImg.addEventListener("mousedown", (e) => {
+      e.preventDefault();
+      isDragging = true;
+      startX = e.clientX - translateX;
+      startY = e.clientY - translateY;
+      zoomedImg.style.cursor = "grabbing";
+    });
+
+    document.addEventListener("mousemove", (e) => {
+      if (!isDragging) return;
+      translateX = e.clientX - startX;
+      translateY = e.clientY - startY;
+      updateTransform();
+    });
+
+    document.addEventListener("mouseup", () => {
+      isDragging = false;
+      zoomedImg.style.cursor = "zoom-out";
+    });
+
+    function updateTransform() {
+      zoomedImg.style.transform = `scale(${zoomLevel}) translate(${translateX / zoomLevel}px, ${translateY / zoomLevel}px)`;
+    }
+
+    let prevScrollpos = window.pageYOffset;
+    const navbar = document.getElementById("navbar");
+    window.onscroll = function () {
+      let currentScrollPos = window.pageYOffset;
+      navbar.style.top = (prevScrollpos > currentScrollPos) ? "0" : "-80px";
+      prevScrollpos = currentScrollPos;
+    };
+  </script>
+  <a href="https://wa.me/51941149156?text=Hola,%20quisiera%20más%20información%20por%20favor"
+     class="whatsapp-float"
+     target="_blank"
+     title="Reservar por WhatsApp">
+     <i class="bi bi-whatsapp"></i>
+  </a>
+</body>
+</html>

@@ -1,0 +1,131 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+footer {
+    margin-top: auto;
+    background-color: rgb(204, 167, 64);
+}
+
+#background-carousel {
+    height: 100%;
+}
+
+body{
+    font-family: 'Bell MT', 'Playfair Display', Georgia, serif;
+    background-color: rgba(197, 177, 112, 1);
+}
+
+#navbar {
+  transition: top 0.4s ease-in-out;
+}
+
+.navbar-nav .nav-link {
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: rgb(206, 156, 19) !important;
+  transform: scale(1.05);
+}
+
+.dropdown-item:focus, 
+.dropdown-item:active {
+  background-color: rgb(206, 156, 19) !important; 
+  color: white !important;
+}
+
+.navbar-brand:hover {
+  opacity: 0.9;
+}
+
+.card-body {
+    height: 500px;
+    overflow-y: auto;
+}
+
+.card-body-2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center; 
+  text-align: center; 
+  height: 200px;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#background-carousel {
+  height: 645px;
+  overflow: hidden;
+}
+
+#background-carousel .carousel-item img {
+  height: 100vh;
+  object-fit: cover;
+}
+
+#navbar {
+  transition: top 0.4s ease-in-out;
+}
+
+.navbar {
+    z-index: 10; 
+    position: relative;
+}
+
+.card-img-top {
+  height: 270px;       
+  object-fit: cover;
+  border-top-left-radius: 0.10rem;
+  border-top-right-radius: 0.10rem;
+}
+
+.carousel-item img {
+    height: 480px;
+    object-fit: cover;
+    width: 50%;
+}
+
+#mainImage {
+  width: 3000%;    
+  max-height: 360px;     
+  object-fit: cover;     
+  border-radius: 8px;
+}
+
+.thumb {
+  width: 100%;          
+  height: 30px;         
+  object-fit: cover;     
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.card {
+  border-radius: 20px !important;
+  overflow: hidden;
+  border: none;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.card img {
+  transition: transform .5s;
+}
+.card:hover img {
+  transform: scale(1.05);
+}
+
+video {
+  border-radius: 25px;
+  overflow: hidden;     
+  display: block;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
